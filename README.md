@@ -1,4 +1,4 @@
-# Title Screen (Sonic 3 & Knuckles)
+# Sonic 3 & Knuckles (Soundtrack)
 
 Мод для **Sonic 3 A.I.R.**, заменяющий музыку титульного экрана Sonic 3 на композицию **Title Screen (Sonic 3 & Knuckles) - Sega Mega Drive**.
 
