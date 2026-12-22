@@ -1,6 +1,6 @@
 # Sonic 3 & Knuckles (Soundtrack)
 
-Мод для **Sonic 3 A.I.R.**, заменяющий музыку титульного экрана Sonic 3 и Sonic & Knuckles на их мешап **Title Screen (Sonic 3 & Knuckles)** и ** Sonic 3 & Knuckles - Sega Mega Drive**.
+Мод для **Sonic 3 A.I.R.**, заменяющий музыку титульного экрана Sonic 3 и Sonic & Knuckles на их мешап **Title Screen (Sonic 3 & Knuckles)** и **Sonic 3 & Knuckles - Sega Mega Drive**.
 
 ## ✨ Возможности
 - Замена музыки титульного экрана Sonic 3 (слот `25_sonic3`) и титульного экрана Sonic & Knuckles (слот `25`).
